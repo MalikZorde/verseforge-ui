@@ -1,0 +1,49 @@
+# ==============================================================================
+# VerseForge UI - .gitignore for Unreal Editor for Fortnite (UEFN) & Verse
+# ==============================================================================
+
+# UEFN / Unreal Engine generated & temporary directories
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.uetemp/
+.uefn/
+.verse/
+
+# Plugin build artifacts
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE & Editor files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.code-workspace
+
+# Compiled & temporary files
+*.dll
+*.exe
+*.pdb
+*.obj
+*.lib
+*.exp
+*.log
+*.tmp
+*.bak
+*.verse.bak
+
+# OS generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+desktop.ini
